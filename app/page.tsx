@@ -1,12 +1,12 @@
-import { Benefits12 } from "@/components/shadcncraft/pro-marketing/benefits/benefits-12";
-import { Benefits13 } from "@/components/shadcncraft/pro-marketing/benefits/benefits-13";
-import { Benefits5 } from "@/components/shadcncraft/pro-marketing/benefits/benefits-5";
+import { Benefits1 } from "@/components/shadcncraft/pro-marketing/benefits/benefits-1";
+import { Benefits3 } from "@/components/shadcncraft/pro-marketing/benefits/benefits-3";
 import { BlogListing3 } from "@/components/shadcncraft/pro-marketing/blog-listings/blog-listing-3";
 import { CTA1 } from "@/components/shadcncraft/pro-marketing/cta/cta-1";
 import { Faqs4 } from "@/components/shadcncraft/pro-marketing/faqs/faqs-4";
 import { Footer1 } from "@/components/shadcncraft/pro-marketing/footers/footer-1";
 import { Hero1 } from "@/components/shadcncraft/pro-marketing/heroes/hero-1";
 import { Metrics7 } from "@/components/shadcncraft/pro-marketing/metrics/metrics-7";
+import { ProductCategory1 } from "@/components/shadcncraft/pro-ecommerce/product-category/product-category-1";
 
 export default function Home() {
   return (
@@ -14,15 +14,15 @@ export default function Home() {
       <Hero1 />
 
       <div id="audience">
-        <Benefits5 />
+        <Benefits3 />
       </div>
 
       <div id="guide">
-        <Benefits12 />
+        <ProductCategory1 />
       </div>
 
       <div id="mistakes">
-        <Benefits13 />
+        <Benefits1 />
       </div>
 
       <div id="examples">

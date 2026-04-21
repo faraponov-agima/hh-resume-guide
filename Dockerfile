@@ -11,12 +11,21 @@ ENV NODE_ENV=production
 ENV NEXT_TELEMETRY_DISABLED=1
 RUN bun run build
 
-FROM oven/bun:1.3.4 AS prod
-WORKDIR /app
-ENV NODE_ENV=production
-ENV NEXT_TELEMETRY_DISABLED=1
+FROM nginx:1.27-alpine AS prod
 
-COPY --from=build /app /app
+COPY --from=build /app/out /usr/share/nginx/html
+RUN cat <<'EOF' > /etc/nginx/conf.d/default.conf
+server {
+  listen 3000;
+  server_name _;
+  root /usr/share/nginx/html;
+  index index.html;
+
+  location / {
+    try_files $uri $uri.html $uri/ =404;
+  }
+}
+EOF
 
 EXPOSE 3000
-CMD ["node", "node_modules/next/dist/bin/next", "start", "-p", "3000", "-H", "0.0.0.0"]
+CMD ["nginx", "-g", "daemon off;"]

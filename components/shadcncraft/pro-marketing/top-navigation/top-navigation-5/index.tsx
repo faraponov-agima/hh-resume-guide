@@ -33,8 +33,8 @@ export function TopNavigation5() {
       <div className="relative mx-auto flex max-w-7xl flex-col justify-between gap-x-5 px-5 md:flex-row lg:gap-x-9 lg:px-8">
         <div className="flex items-center justify-between">
           <Link href="/" aria-label="На главную" className="inline-flex items-center">
-            <PlaceholderLogo onlyIcon className="h-8 w-auto md:hidden" />
-            <PlaceholderLogo className="hidden w-[116px] md:block lg:w-[128px]" />
+            <PlaceholderLogo onlyIcon className="md:hidden" />
+            <PlaceholderLogo className="hidden md:flex lg:gap-3" />
           </Link>
 
           <Button

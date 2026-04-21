@@ -18,7 +18,7 @@ function Metric({
       data-size={size}
       data-alignment={alignment}
       className={cn(
-        "group/metric flex max-w-xl flex-col items-start gap-y-0.5 font-sans",
+        "group/metric flex w-full min-w-0 max-w-xl flex-col items-start gap-y-0.5 font-sans",
         "data-[alignment=left]:border-l data-[alignment=left]:pl-6",
         "data-[alignment=center]:items-center data-[alignment=center]:gap-y-1.5 data-[alignment=center]:text-center",
         className
@@ -33,7 +33,7 @@ function MetricLabel({ className, ...props }: React.ComponentProps<"div">) {
     <div
       data-slot="metric-label"
       className={cn(
-        "text-3xl font-semibold tracking-tight text-foreground group-data-[size=lg]/metric:text-5xl",
+        "text-2xl leading-none font-semibold tracking-tight text-foreground break-words hyphens-auto group-data-[size=lg]/metric:text-4xl",
         className
       )}
       {...props}

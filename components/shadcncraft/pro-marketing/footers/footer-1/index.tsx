@@ -19,7 +19,7 @@ export function Footer1() {
         <div className="grid gap-12 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1.95fr)] lg:gap-16">
           <div className="flex flex-col gap-6">
             <Link href="/" aria-label="На главную" className="inline-flex w-fit items-center">
-              <PlaceholderLogo onlyIcon className="h-11 w-auto" />
+              <PlaceholderLogo onlyIcon className="size-11" />
             </Link>
 
             <div className="space-y-3 text-sm text-muted-foreground">

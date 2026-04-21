@@ -21,9 +21,7 @@ export function Hero1() {
         <div className="mx-auto flex max-w-7xl flex-col gap-12 px-5 lg:gap-16 lg:px-8">
           <PageHeading alignment="center" className="mx-auto w-full">
             <PageHeadingTagline>Бесплатный гайд hh.ru</PageHeadingTagline>
-            <PageHeadingTitle>
-              Сильное резюме, которое зовут на интервью
-            </PageHeadingTitle>
+            <PageHeadingTitle>Резюме, которое приводит на интервью</PageHeadingTitle>
             <PageHeadingBody>
               Как показать свой уровень в резюме: структура, частые ошибки и
               чек-лист.

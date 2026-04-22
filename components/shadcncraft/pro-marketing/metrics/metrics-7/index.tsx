@@ -15,20 +15,20 @@ export function Metrics7() {
     <section className="py-12 lg:py-20">
       <div className="mx-auto flex max-w-7xl flex-col gap-12 px-5 lg:gap-16 lg:px-8">
         <SectionHeading alignment="center" className="mx-auto w-full max-w-3xl">
-          <SectionHeadingTitle>Что будет на выходе</SectionHeadingTitle>
+          <SectionHeadingTitle>Какой результат должен дать этот гайд</SectionHeadingTitle>
           <SectionHeadingBody>
-            После гайда у вас будет не просто аккуратное резюме, а понятный
-            документ, который быстрее проходит первый просмотр и проще
-            адаптируется под конкретную вакансию.
+            Цель не в том, чтобы резюме стало просто аккуратнее. Цель в том,
+            чтобы его быстрее понимали, легче соотносили с вакансией и чаще
+            двигали дальше.
           </SectionHeadingBody>
         </SectionHeading>
 
         <div className="grid justify-center gap-5 md:grid-cols-2 lg:grid-cols-4 lg:gap-9">
           <Metric size="lg" alignment="center">
-            <MetricLabel>Позиционирование</MetricLabel>
+            <MetricLabel>Первый просмотр</MetricLabel>
             <MetricSubLabel>
-              Первый экран ясно показывает вашу роль, уровень и направление, без
-              расплывчатых формулировок.
+              Рекрутер быстрее понимает вашу роль, уровень и специализацию уже
+              по верхней части резюме.
             </MetricSubLabel>
             <MetricActionButton render={<a href="#guide" />}>
               Смотреть структуру
@@ -36,21 +36,21 @@ export function Metrics7() {
           </Metric>
 
           <Metric size="lg" alignment="center">
-            <MetricLabel>Достижения</MetricLabel>
+            <MetricLabel>Аргументы</MetricLabel>
             <MetricSubLabel>
-              Опыт описан через результат, влияние и масштаб, а не через список
-              обязанностей.
+              Опыт звучит через результат, влияние и масштаб, поэтому сильные
+              кейсы работают как доказательство ценности.
             </MetricSubLabel>
             <MetricActionButton render={<a href="#examples" />}>
-              Посмотреть разбор
+              Посмотреть разборы
             </MetricActionButton>
           </Metric>
 
           <Metric size="lg" alignment="center">
             <MetricLabel>Релевантность</MetricLabel>
             <MetricSubLabel>
-              Резюме легче адаптировать под вакансию, потому что ключевые акценты
-              и навыки уже собраны правильно.
+              Резюме проще адаптировать под вакансию, потому что ключевые
+              навыки и акценты уже собраны логично.
             </MetricSubLabel>
             <MetricActionButton render={<a href="#mistakes" />}>
               Избежать ошибок
@@ -58,10 +58,10 @@ export function Metrics7() {
           </Metric>
 
           <Metric size="lg" alignment="center">
-            <MetricLabel>Финальная проверка</MetricLabel>
+            <MetricLabel>Готовность к отклику</MetricLabel>
             <MetricSubLabel>
-              У вас есть готовый чек-лист, чтобы быстро убрать воду, повторы и
-              слабые места перед отправкой.
+              Чек-лист помогает быстро убрать шум, слабые места и повторы перед
+              отправкой.
             </MetricSubLabel>
             <MetricActionButton
               render={<a href="/files/hh-strong-resume-checklist.txt" download />}

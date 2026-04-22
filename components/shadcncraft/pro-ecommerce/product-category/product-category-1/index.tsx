@@ -18,12 +18,12 @@ export function ProductCategory1() {
     <section className="py-12 lg:py-20">
       <div className="mx-auto flex max-w-7xl flex-col gap-12 px-5 lg:gap-16 lg:px-8">
         <SectionHeading alignment="center" className="mx-auto w-full max-w-3xl">
-          <SectionHeadingTagline>Что внутри гайда</SectionHeadingTagline>
-          <SectionHeadingTitle>Три части, из которых собирается сильное резюме</SectionHeadingTitle>
+          <SectionHeadingTagline>Что именно усиливает гайд</SectionHeadingTagline>
+          <SectionHeadingTitle>Три рычага, которые влияют на шанс пройти дальше</SectionHeadingTitle>
           <SectionHeadingBody>
-            Вместо длинного текста, короткая карта содержания. Внутри всё, что
-            помогает быстро пересобрать резюме под нужную роль и не потерять
-            главное.
+            Фокус не на красивой упаковке ради упаковки. Внутри три ключевые
+            зоны, из-за которых резюме либо цепляет на первом просмотре, либо
+            теряет внимание.
           </SectionHeadingBody>
         </SectionHeading>
 
@@ -50,20 +50,20 @@ export function ProductCategory1() {
 
 const categories = [
   {
-    title: "Сильный первый экран",
-    description: "Название роли, специализация, формат работы и короткое позиционирование без воды.",
+    title: "Первый экран с ясным позиционированием",
+    description: "Роль, специализация и ценность кандидата считываются сразу, без общих слов и лишнего шума.",
     image: "/hh/lifestyle/lifestyle-5.jpg",
     href: "#mistakes",
   },
   {
-    title: "Опыт через результат",
-    description: "Как перевести обязанности в достижения, показать влияние, масштаб и заметный эффект.",
+    title: "Опыт, который доказывает результат",
+    description: "Пункты опыта показывают вклад, масштаб и эффект, а не просто список задач.",
     image: "/hh/lifestyle/lifestyle-3.jpg",
     href: "#examples",
   },
   {
-    title: "Адаптация и проверка",
-    description: "Навыки, акценты под вакансию и финальный чек-лист перед откликом на позицию.",
+    title: "Релевантность под нужную вакансию",
+    description: "Акценты, навыки и финальная проверка помогают быстрее адаптировать резюме под конкретную роль.",
     image: "/hh/object/object-2.jpg",
     href: "#download",
   },

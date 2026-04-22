@@ -11,17 +11,17 @@ export function CTA1() {
       <div className="mx-auto flex max-w-7xl flex-col gap-3 px-5 lg:px-8">
         <SectionHeading alignment="center">
           <SectionHeadingTitle>
-            Скачайте чек-лист сильного резюме и проверьте своё за 15 минут
+            Скачайте чек-лист и проверьте, мешает ли резюме дойти до интервью
           </SectionHeadingTitle>
           <SectionHeadingBody>
-            Он поможет быстро увидеть, где резюме теряет силу, в заголовке,
-            опыте, навыках, структуре и финальной подаче перед откликом.
+            За 15 минут увидите, где документ теряет силу, и поймёте, что
+            исправить перед следующим откликом.
           </SectionHeadingBody>
         </SectionHeading>
 
         <div className="flex flex-col gap-3 md:flex-row md:justify-center">
           <Button variant="secondary" render={<a href="#examples" />}>
-            Посмотреть разборы
+            Посмотреть примеры
           </Button>
           <Button
             render={<a href="/files/hh-strong-resume-checklist.txt" download />}

@@ -30,7 +30,7 @@ export function Faqs4() {
         <div className="flex flex-col items-center gap-3 text-center">
           <p className="text-base font-medium text-primary">FAQ</p>
           <h2 className="text-4xl font-medium tracking-[-0.025em] text-foreground lg:text-5xl lg:leading-none">
-            Частые вопросы о сильном резюме
+            Частые вопросы о резюме, которое лучше проходит первый просмотр
           </h2>
         </div>
 
@@ -40,7 +40,7 @@ export function Faqs4() {
           ))}
 
           <p className="text-center text-base font-medium text-foreground">
-            Хотите быстро проверить своё резюме?{" "}
+            Хотите быстро проверить резюме на слабые места?{" "}
             <a
               href="/files/hh-strong-resume-checklist.txt"
               download
